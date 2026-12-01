@@ -1,10 +1,10 @@
-"""Check marks records and calculate simple performance summaries."""
+
 
 from student_records import read_csv
 
 
 def load_marks(filename, students):
-    """Load marks rows with numbers inside the allowed range."""
+   
     rows, errors = read_csv(filename, ["student_id", "subject", "marks", "maximum_marks"])
     marks_rows = []
 
@@ -38,7 +38,7 @@ def load_marks(filename, students):
 
 
 def summarize_performance(rows, weak_threshold=60):
-    """Calculate subject percentages and each student's overall percentage."""
+    
     subject_totals = {}
     overall_totals = {}
 
