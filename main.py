@@ -1,4 +1,4 @@
-"""Start the student attendance and performance report."""
+
 
 from attendance import load_attendance, summarize_attendance
 from performance import load_marks, summarize_performance
@@ -12,14 +12,14 @@ WEAK_SUBJECT_PERCENT = 60
 
 
 def display_percent(percent):
-    """Turn a number into a percentage for the report."""
+    
     if percent is None:
         return "Unavailable"
     return "{:.1f}%".format(percent)
 
 
 def make_report(students, attendance_rows, marks_rows):
-    """Build the report using the other four project modules."""
+    
     flags = find_attendance_anomalies(attendance_rows)
     conflict_keys = conflicting_attendance_keys(flags)
     attendance_summary = summarize_attendance(
@@ -104,7 +104,7 @@ def make_report(students, attendance_rows, marks_rows):
 
 
 def run():
-    """Load the sample CSV files, check the data, and print a report."""
+   
     students, student_errors = load_students("data/students.csv")
     attendance_rows, attendance_errors = load_attendance("data/attendance.csv", students)
     marks_rows, marks_errors = load_marks("data/marks.csv", students)
