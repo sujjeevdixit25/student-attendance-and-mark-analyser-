@@ -1,10 +1,10 @@
-"""Check attendance records and calculate attendance percentages."""
+
 
 from student_records import read_csv
 
 
 def load_attendance(filename, students):
-    """Load valid attendance rows from a CSV file."""
+    
     rows, errors = read_csv(filename, ["student_id", "subject", "session_id", "status"])
     attendance = []
 
