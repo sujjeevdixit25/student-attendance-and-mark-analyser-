@@ -6,7 +6,7 @@ from proxycatcher import find_attendance_anomalies, conflicting_attendance_keys
 from student_records import load_students
 
 
-# Change these two numbers if your instructor wants different thresholds.
+
 MINIMUM_ATTENDANCE_PERCENT = 75
 WEAK_SUBJECT_PERCENT = 60
 
