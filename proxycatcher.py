@@ -1,8 +1,8 @@
-"""Find repeated attendance session records for faculty review."""
+
 
 
 def find_attendance_anomalies(rows):
-    """Return duplicate session keys, their reasons, and CSV row numbers."""
+   
     flags = []
     checked_keys = []
 
@@ -47,7 +47,7 @@ def find_attendance_anomalies(rows):
 
 
 def conflicting_attendance_keys(flags):
-    """Return duplicate keys with conflicting statuses."""
+    
     keys = []
 
     for flag in flags:
