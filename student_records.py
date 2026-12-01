@@ -1,10 +1,10 @@
-"""Read student information from a CSV file."""
+
 
 import csv
 
 
 def read_csv(filename, required_columns):
-    """Read rows from a CSV file and check that it has the needed columns."""
+    
     rows = []
     errors = []
 
@@ -50,7 +50,7 @@ def read_csv(filename, required_columns):
 
 
 def load_students(filename):
-    """Load student profiles and skip rows with missing or repeated IDs."""
+    
     rows, errors = read_csv(filename, ["student_id", "name", "section"])
     students = {}
 
